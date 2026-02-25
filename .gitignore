@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # log- files
-gaem_state.jsonl
+game_state.jsonl
