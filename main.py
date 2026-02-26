@@ -51,6 +51,7 @@ def main():
                 if asteroid.collides_with(projectile):
                     asteroid.split()
                     projectile.kill()
+                    asteroid.kill()
                     log_event("asteroid_shot")
         screen.fill("black")
         for i in drawable:

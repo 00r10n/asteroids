@@ -26,5 +26,4 @@ class Asteroid(CircleShape):
             asteroid_1.velocity = vect1 * 1.2
             asteroid_2 = Asteroid(self.position.x, self.position.y, new_radius)
             asteroid_2.velocity = vect2 * 1.2
-            self.kill()
 
