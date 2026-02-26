@@ -49,7 +49,7 @@ def main():
             
             for projectile in shots:
                 if asteroid.collides_with(projectile):
-                    asteroid.kill()
+                    asteroid.split()
                     projectile.kill()
                     log_event("asteroid_shot")
         screen.fill("black")
